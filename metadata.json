@@ -1,0 +1,7 @@
+{
+  "name": "Mosmiyat",
+  "description": "Mosmiyat weather application with city search, 5-day forecast, saved locations, and rain precipitation analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
